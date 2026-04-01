@@ -1,0 +1,105 @@
+/* Mengatur font dasar dan warna background halaman */
+body {
+    background-color: #f4f7f6;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Mempercantik Header Judul */
+#judul {
+    text-align: center;
+    font-size: 24pt;
+    background-color: #2E7D32; /* Hijau modern */
+    color: white;
+    padding: 20px;
+    font-weight: 700;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+/* Mengatur posisi tabel agar di tengah */
+.table-container {
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+/* Mempercantik Tabel (Efek Card/Kartu) */
+table {
+    background-color: white;
+    border-collapse: collapse;
+    border-radius: 12px; /* Sudut membulat */
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08); /* Efek bayangan */
+    width: 100%;
+    max-width: 800px;
+}
+
+/* Header di dalam Tabel */
+th {
+    background-color: #C8E6C9; /* Hijau pastel lembut */
+    padding: 20px;
+}
+
+#jdl {
+    color: #1B5E20;
+    text-align: center;
+    font-weight: 700;
+    font-size: 16pt;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Kolom / Sel Tabel */
+td {
+    padding: 40px 30px;
+    vertical-align: top;
+    width: 50%;
+    border-right: 1px solid #eee; /* Garis pemisah antar anggota */
+}
+
+td:last-child {
+    border-right: none; /* Menghilangkan garis di kolom terakhir */
+}
+
+/* Efek Foto Profil Lingkaran */
+.foto-profil {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%; /* Membuat foto jadi lingkaran penuh */
+    border: 5px solid #E8F5E9;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    transition: transform 0.3s ease;
+}
+
+.foto-profil:hover {
+    transform: scale(1.05); /* Efek membesar saat foto disentuh kursor */
+}
+
+/* Mengatur Teks Informasi */
+.info-box {
+    text-align: left;
+    display: inline-block;
+    width: 100%;
+    margin-left: 20px;
+}
+
+/* Mempertahankan ID sesuai modul tapi layout diperbaiki */
+#member {
+    width: 80px;
+    display: inline-block;
+    font-weight: 600;
+    color: #555;
+    margin: 8px 0;
+}
+
+#mnama, #mposisi, #mtgl, #msub {
+    display: inline-block;
+    font-weight: 400;
+    color: #111;
+    margin: 8px 0;
+}
